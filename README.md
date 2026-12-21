@@ -1,24 +1,29 @@
-# LW Optimizer v2.2.2 Beta
+# LW Optimizer v2.3 Beta
 
-## Choose one download
+A free Windows 10 and 11 x64 gaming utility. See which game is running, monitor usage and review compatible settings. No account required.
 
-Windows 10 and 11 x64 · No account or license key required
-
-| Download | Which should I choose? |
+| Download | Choose this if |
 | --- | --- |
-| **[Setup EXE](https://github.com/Eron-xyz/Lw-Tweaker/releases/download/v2.2.2-beta/LW-Optimizer-v2.2.2-Beta-Setup-x64.exe)** · 345 MB | **Recommended for most PCs.** Run the installer, then open LW Optimizer from Start. Includes the offline WebView2 installer. |
-| **[Portable EXE](https://github.com/Eron-xyz/Lw-Tweaker/releases/download/v2.2.2-beta/LWOptimizer.exe)** · 156 MB | **Run directly without installing.** Requires WebView2. If it’s missing, choose Setup. |
+| [Setup EXE](https://github.com/Eron-xyz/Lw-Tweaker/releases/download/v2.3.0-beta/LW-Optimizer-v2.3.0-Beta-Setup-x64.exe) · 345 MB | You want a Start menu shortcut or need the included WebView2 runtime. |
+| [Portable EXE](https://github.com/Eron-xyz/Lw-Tweaker/releases/download/v2.3.0-beta/LWOptimizer.exe) · 156 MB | You already have WebView2 and want to run the app directly. |
 
-On first launch, select **Create restore point** and wait for confirmation. Then choose **I understand, continue** and test one change at a time.
+![LW Optimizer v2.3 dashboard showing ROS Origin with Boost inactive](https://raw.githubusercontent.com/Eron-xyz/Lw-Tweaker/main/dashboard.png)
 
-![LW Optimizer dashboard](https://raw.githubusercontent.com/Eron-xyz/Lw-Tweaker/main/dashboard.png)
+## New in v2.3
 
-## Before you change Windows
+- See detected games, Boost status, recommendations and live usage on the dashboard.
+- Search Optimize by category or filter by applied and available settings.
+- Track recent CPU, GPU and RAM readings in Monitor.
+- Resize the window, reduce motion and choose the refresh interval. Startup now shows the LW logo and placeholders while data loads.
 
-This unsigned beta requests administrator access. Windows may show an unknown publisher warning. Only run the app if you trust the download.
+## Before you start
 
-LW Optimizer monitors system usage, detects running games and filters available tweaks by Windows version and hardware. Performance varies. Some settings can affect stability, security or connectivity. Windows 11 was tested on AMD hardware. Windows 10 compatibility was simulated.
+This unsigned beta requests administrator access. Windows may show an unknown publisher warning. Only run software you trust. Close older versions first.
 
-Back up important files and test one change at a time. Use **Undo** before uninstalling if you want to restore saved settings. Some changes require a restart. Undo cannot recover deleted files or uninstalled apps.
+Back up important files. On first launch, choose **Create restore point** and wait for confirmation. If it fails, check Windows System Protection before changing settings. Choose **I understand, continue** to open the dashboard. Game detection alone does not activate Boost.
 
-[Report a beta issue](https://github.com/Eron-xyz/Lw-Tweaker/issues) with your Windows build, CPU, GPU and the steps to reproduce it. Remove personal information first.
+Review one change at a time. Results vary by hardware and workload. Some changes can affect stability, connectivity or security and may require a restart. Use **Undo** before uninstalling to restore saved settings. Undo cannot restore deleted files or removed apps.
+
+The v2.3 interface was tested on Windows 11 with AMD hardware in read-only mode. Windows 10 compatibility was simulated. Full hardware testing is still pending.
+
+[Report a beta issue](https://github.com/Eron-xyz/Lw-Tweaker/issues) with your Windows build, CPU, GPU and reproduction steps. Remove personal information first.
