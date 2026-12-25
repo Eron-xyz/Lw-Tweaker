@@ -1,38 +1,31 @@
-# LW Optimizer v2.3.1 Beta
+# LW Optimizer v2.5.0 Beta
 
-A free Windows 10 and 11 x64 gaming utility. See which game is running, monitor usage and review compatible settings. No account required.
+A free, closed-source gaming utility for Windows 10 and 11 x64. Monitor performance, detect games and review compatible Windows settings. No account required.
 
 | Download | Choose this if |
 | --- | --- |
-| [Setup EXE](https://github.com/Eron-xyz/Lw-Tweaker/releases/download/v2.3.1-beta/LW-Optimizer-v2.3.1-Beta-Setup-x64.exe) · 345 MB | You want a Start menu shortcut or need the included WebView2 runtime. |
-| [Portable EXE](https://github.com/Eron-xyz/Lw-Tweaker/releases/download/v2.3.1-beta/LWOptimizer.exe) · 156 MB | You already have WebView2 and want to run the app directly. |
+| [Setup EXE](https://github.com/Eron-xyz/Lw-Tweaker/releases/download/v2.5.0-beta/LW-Optimizer-v2.5.0-Beta-Setup-x64.exe) · 346 MiB | You want a Start menu shortcut or need the included WebView2 runtime. |
+| [Portable EXE](https://github.com/Eron-xyz/Lw-Tweaker/releases/download/v2.5.0-beta/LWOptimizer.exe) · 157 MiB | You have WebView2 and want to run the app directly. |
 
-## What’s new in v2.3.1
+## What's new since v2.3.1
 
-- **Create multiple restore points on the same day.** Open **Backup & Restore**, optionally name the point, then select **Create restore point**. Wait for confirmation before creating another. Each new point is checked against the Windows restore list.
-- **See local times and clearer errors.** Restore points now show your local time. A short message explains what to check when creation fails.
-- **Review changes in the center of the app.** Confirmation prompts open with **Cancel** selected. Routine notifications stay in the lower-right corner.
+- **Smart Full Optimization** reviews your hardware, power status and existing settings. Open **Optimize → Presets → Smart Full Optimization → Review changes**. Smart skips conflicts and settings already in place. If nothing qualifies, no changes are needed.
+- **Restore and Undo**. Smart verifies a new Windows restore point before applying changes. Use **Undo** on the same preset to restore its saved settings. Smart leaves installed apps and services alone.
+- **Hardware checks** filter incompatible tweaks and presets. Smart now explains when the active power plan differs from a saved change and keeps the current plan.
+- **Game profiles and benchmarks** let you compare sessions and manage per-game power plans.
 
-If Windows skips a request because a recent restore point exists, LW Optimizer temporarily sets the system-wide creation interval to zero, retries once, then restores the previous setting. Keep the app running until the operation finishes. System Protection must be enabled.
-
-![LW Optimizer v2.3 dashboard showing ROS Origin with Boost inactive](https://raw.githubusercontent.com/Eron-xyz/Lw-Tweaker/main/dashboard.png)
-
-## Earlier in v2.3
-
-- See detected games, Boost status, recommendations and live usage on the dashboard.
-- Search Optimize by category or filter by applied and available settings.
-- Track recent CPU, GPU and RAM readings in Monitor.
-- Resize the window, reduce motion and choose the refresh interval. Startup now shows the LW logo and placeholders while data loads.
+![LW Optimizer v2.3 dashboard showing ROS Origin with Boost inactive](dashboard.png)
 
 ## Before you start
 
-This unsigned beta requests administrator access. Windows may show an unknown publisher warning. Only run software you trust. Close older versions first.
+Close older versions, back up important files and enable Windows System Protection. This unsigned beta requires administrator access. Windows may show an unknown publisher warning. Only run software you trust.
 
-Back up important files. On first launch, choose **Create restore point** and wait for confirmation. If it fails, check Windows System Protection before changing settings. Choose **I understand, continue** to open the dashboard. Game detection alone does not activate Boost.
+On first launch, review the warning and create a restore point. If Windows limits repeated requests, LW Optimizer temporarily changes the restore point interval and restores it after retrying. Keep the app open until it finishes.
 
-Review one change at a time. Results vary by hardware and workload. Some changes can affect stability, connectivity or security and may require a restart. Use **Undo** before uninstalling to restore saved settings. Undo cannot restore deleted files or removed apps.
+Some changes require a restart. Review service changes carefully. Disabling services can affect printing, Bluetooth and Windows Search. Undo cannot recover removed apps or deleted files. Undo changes before uninstalling.
 
-The v2.3 interface was tested on Windows 11 with AMD hardware in read-only mode. Repeated restore-point creation and Windows 10 compatibility were tested in simulation. Full hardware testing is still pending.
+**Testing** covered live restore point creation, transparency changes and Undo on one Windows 11 AMD desktop. No measurable speedup was demonstrated. Gaming FPS gains and broad hardware compatibility remain unverified.
 
-[Report a beta issue](https://github.com/Eron-xyz/Lw-Tweaker/issues) with your Windows build, CPU, GPU and reproduction steps. Remove personal information first.
+[Report an issue](https://github.com/Eron-xyz/Lw-Tweaker/issues) with your Windows build, hardware and steps to reproduce. Remove personal details first.
 
+[Previous releases](https://github.com/Eron-xyz/Lw-Tweaker/releases)
